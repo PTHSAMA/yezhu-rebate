@@ -1,7 +1,7 @@
 {
-  "version": "20261127120427",
-  "updated_at": "2026-11-27 12:04:27",
-  "count": 593,
+  "version": "20261130122253",
+  "updated_at": "2026-11-30 12:22:53",
+  "count": 594,
   "brands": [
     {
       "id": "1",
@@ -6326,7 +6326,7 @@
       "rebates": {
         "乐天明洞": 0.12,
         "乐天蚕室": 0.0,
-        "新世界": 0.08,
+        "新世界": 0.09,
         "新罗": 0.07,
         "爱宝客": 0.11,
         "济州乐天": 0.06
@@ -6707,7 +6707,7 @@
       "remark": "",
       "discount": null,
       "rebates": {
-        "新世界": 0.05
+        "新世界": 0.07
       }
     },
     {
@@ -6799,7 +6799,7 @@
       "remark": "",
       "discount": null,
       "rebates": {
-        "新世界": 0.13
+        "新世界": 0.14
       }
     },
     {
@@ -7370,16 +7370,28 @@
     {
       "id": "553",
       "category": "食品",
+      "english": "RAYDEL",
+      "chinese": "RAYDEL",
+      "remark": "",
+      "discount": null,
+      "rebates": {
+        "新世界": 0.06,
+        "济州乐天": 0.09
+      }
+    },
+    {
+      "id": "554",
+      "category": "食品",
       "english": "타이거모닝",
       "chinese": "TIGER MORNING",
       "remark": "",
       "discount": null,
       "rebates": {
-        "新世界": 0.04
+        "新世界": 0.0
       }
     },
     {
-      "id": "554",
+      "id": "555",
       "category": "食品",
       "english": "한국식품",
       "chinese": "韩国食品",
@@ -7390,7 +7402,7 @@
       }
     },
     {
-      "id": "555",
+      "id": "556",
       "category": "食品",
       "english": "CENTRUM",
       "chinese": "善存",
@@ -7401,7 +7413,7 @@
       }
     },
     {
-      "id": "556",
+      "id": "557",
       "category": "纪念品",
       "english": "HAESOO.L",
       "chinese": "海秀儿(14K除外)",
@@ -7415,7 +7427,7 @@
       }
     },
     {
-      "id": "557",
+      "id": "558",
       "category": "纪念品",
       "english": "HAESOO.L JEW (14K)",
       "chinese": "海秀儿(14K足金)",
@@ -7429,7 +7441,7 @@
       }
     },
     {
-      "id": "558",
+      "id": "559",
       "category": "纪念品",
       "english": "KAKAO FRIENDS",
       "chinese": "可可朋友",
@@ -7442,7 +7454,7 @@
       }
     },
     {
-      "id": "559",
+      "id": "560",
       "category": "纪念品",
       "english": "PORORO",
       "chinese": "宝露露",
@@ -7455,7 +7467,7 @@
       }
     },
     {
-      "id": "560",
+      "id": "561",
       "category": "纪念品",
       "english": "에이치에스에프",
       "chinese": "HSF",
@@ -7466,7 +7478,7 @@
       }
     },
     {
-      "id": "561",
+      "id": "562",
       "category": "纪念品",
       "english": "주영엔에스",
       "chinese": "JUYEONG NS",
@@ -7477,7 +7489,7 @@
       }
     },
     {
-      "id": "562",
+      "id": "563",
       "category": "纪念品",
       "english": "오설록",
       "chinese": "OSULLOC",
@@ -7489,7 +7501,7 @@
       }
     },
     {
-      "id": "563",
+      "id": "564",
       "category": "纪念品",
       "english": "쎄콩데",
       "chinese": "SECONDAIRE",
@@ -7500,7 +7512,7 @@
       }
     },
     {
-      "id": "564",
+      "id": "565",
       "category": "纪念品",
       "english": "슈퍼말차",
       "chinese": "SUPER MATCHA",
@@ -7511,7 +7523,7 @@
       }
     },
     {
-      "id": "565",
+      "id": "566",
       "category": "纪念品",
       "english": "MONDAY EDITION",
       "chinese": "MONDAY EDITION",
@@ -7523,7 +7535,7 @@
       }
     },
     {
-      "id": "566",
+      "id": "567",
       "category": "纪念品",
       "english": "TANI BY MINETANI",
       "chinese": "TANI BY MINETANI",
@@ -7535,7 +7547,7 @@
       }
     },
     {
-      "id": "567",
+      "id": "568",
       "category": "纪念品",
       "english": "THE PARKJI",
       "chinese": "THE PARKJI",
@@ -7547,7 +7559,7 @@
       }
     },
     {
-      "id": "568",
+      "id": "569",
       "category": "纪念品",
       "english": "누리에",
       "chinese": "NURIE",
@@ -7560,7 +7572,7 @@
       }
     },
     {
-      "id": "569",
+      "id": "570",
       "category": "纪念品",
       "english": "VERGUM MAKING",
       "chinese": "VERGUM MAKING",
@@ -7572,7 +7584,7 @@
       }
     },
     {
-      "id": "570",
+      "id": "571",
       "category": "纪念品",
       "english": "유엠(코스메틱)",
       "chinese": "UM(化妆品)",
@@ -7583,7 +7595,7 @@
       }
     },
     {
-      "id": "571",
+      "id": "572",
       "category": "纪念品",
       "english": "유엠(유아)",
       "chinese": "UM(幼儿用品)",
@@ -7594,7 +7606,7 @@
       }
     },
     {
-      "id": "572",
+      "id": "573",
       "category": "纪念品",
       "english": "유엠(캐릭터)",
       "chinese": "UM(玩具)",
@@ -7606,7 +7618,7 @@
       }
     },
     {
-      "id": "573",
+      "id": "574",
       "category": "电子",
       "english": "DYSON KOREA",
       "chinese": "戴森",
@@ -7622,7 +7634,7 @@
       }
     },
     {
-      "id": "574",
+      "id": "575",
       "category": "电子",
       "english": "AFTER SHOKZ",
       "chinese": "AFTER SHOKZ",
@@ -7633,7 +7645,7 @@
       }
     },
     {
-      "id": "575",
+      "id": "576",
       "category": "电子",
       "english": "BANG&OLUFSEN",
       "chinese": "B&O",
@@ -7646,7 +7658,7 @@
       }
     },
     {
-      "id": "576",
+      "id": "577",
       "category": "电子",
       "english": "BOWERS&WILKINS",
       "chinese": "BOWERS&WILKINS",
@@ -7657,7 +7669,7 @@
       }
     },
     {
-      "id": "577",
+      "id": "578",
       "category": "电子",
       "english": "GOPRO",
       "chinese": "GOPRO",
@@ -7670,7 +7682,7 @@
       }
     },
     {
-      "id": "578",
+      "id": "579",
       "category": "电子",
       "english": "PHILIPS",
       "chinese": "飞利浦",
@@ -7684,7 +7696,7 @@
       }
     },
     {
-      "id": "579",
+      "id": "580",
       "category": "电子",
       "english": "EVEN REALITIES",
       "chinese": "EVEN REALITIES",
@@ -7695,7 +7707,7 @@
       }
     },
     {
-      "id": "580",
+      "id": "581",
       "category": "电子",
       "english": "PLAUD",
       "chinese": "PLAUD",
@@ -7706,7 +7718,7 @@
       }
     },
     {
-      "id": "581",
+      "id": "582",
       "category": "电子",
       "english": "쿠쿠",
       "chinese": "福库",
@@ -7719,7 +7731,7 @@
       }
     },
     {
-      "id": "582",
+      "id": "583",
       "category": "电子",
       "english": "삼성",
       "chinese": "三星",
@@ -7738,7 +7750,7 @@
       }
     },
     {
-      "id": "583",
+      "id": "584",
       "category": "电子",
       "english": "SONY",
       "chinese": "索尼",
@@ -7749,7 +7761,7 @@
       }
     },
     {
-      "id": "584",
+      "id": "585",
       "category": "电子",
       "english": "LG",
       "chinese": "LG",
@@ -7760,7 +7772,7 @@
       }
     },
     {
-      "id": "585",
+      "id": "586",
       "category": "电子",
       "english": "INSTA360",
       "chinese": "INSTA360",
@@ -7771,7 +7783,7 @@
       }
     },
     {
-      "id": "586",
+      "id": "587",
       "category": "电子",
       "english": "골프버디",
       "chinese": "GOLFBUDDY",
@@ -7782,7 +7794,7 @@
       }
     },
     {
-      "id": "587",
+      "id": "588",
       "category": "电子",
       "english": "AFTERSHOKZ",
       "chinese": "AFTERSHOKZ",
@@ -7796,7 +7808,7 @@
       }
     },
     {
-      "id": "588",
+      "id": "589",
       "category": "电子",
       "english": "BOSE",
       "chinese": "BOSE",
@@ -7815,7 +7827,7 @@
       }
     },
     {
-      "id": "589",
+      "id": "590",
       "category": "电子",
       "english": "AUDIO-TECHNICA",
       "chinese": "AUDIO-TECHNICA",
@@ -7827,7 +7839,7 @@
       }
     },
     {
-      "id": "590",
+      "id": "591",
       "category": "电子",
       "english": "FUJI",
       "chinese": "富士",
@@ -7840,7 +7852,7 @@
       }
     },
     {
-      "id": "591",
+      "id": "592",
       "category": "电子",
       "english": "니블스",
       "chinese": "NIBBLES",
@@ -7851,7 +7863,7 @@
       }
     },
     {
-      "id": "592",
+      "id": "593",
       "category": "电子",
       "english": "PANASONIC",
       "chinese": "松下",
@@ -7864,7 +7876,7 @@
       }
     },
     {
-      "id": "593",
+      "id": "594",
       "category": "电子",
       "english": "선경DFS ACC(국산)",
       "chinese": "선경DFS ACC(本土)",
@@ -7875,7 +7887,7 @@
       }
     },
     {
-      "id": "594",
+      "id": "595",
       "category": "电子",
       "english": "풀리오",
       "chinese": "PULIO",
