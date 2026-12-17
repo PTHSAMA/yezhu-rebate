@@ -1,7 +1,7 @@
 {
-  "version": "20261214112954",
-  "updated_at": "2026-12-14 11:29:54",
-  "count": 581,
+  "version": "20261217124343",
+  "updated_at": "2026-12-17 12:43:43",
+  "count": 582,
   "brands": [
     {
       "id": "1",
@@ -1228,7 +1228,7 @@
       "rebates": {
         "乐天明洞": 0.24,
         "乐天蚕室": 0.24,
-        "新世界": 0.22
+        "新世界": 0.24
       }
     },
     {
@@ -2310,7 +2310,7 @@
       "rebates": {
         "乐天明洞": 0.21,
         "乐天蚕室": 0.0,
-        "新世界": 0.17,
+        "新世界": 0.21,
         "济州乐天": 0.17
       }
     },
@@ -3915,6 +3915,18 @@
     {
       "id": "282",
       "category": "珠宝&手表",
+      "english": "ICEBALL",
+      "chinese": "ICEBALL",
+      "remark": "",
+      "discount": null,
+      "rebates": {
+        "乐天明洞": 0.05,
+        "乐天蚕室": 0.05
+      }
+    },
+    {
+      "id": "283",
+      "category": "珠宝&手表",
       "english": "IWC",
       "chinese": "万国",
       "remark": "会员9折",
@@ -3927,7 +3939,7 @@
       }
     },
     {
-      "id": "283",
+      "id": "284",
       "category": "珠宝&手表",
       "english": "JAEGER LECOULTRE",
       "chinese": "积家",
@@ -3941,7 +3953,7 @@
       }
     },
     {
-      "id": "284",
+      "id": "285",
       "category": "珠宝&手表",
       "english": "LONGINES",
       "chinese": "浪琴",
@@ -3959,7 +3971,7 @@
       }
     },
     {
-      "id": "285",
+      "id": "286",
       "category": "珠宝&手表",
       "english": "LLOYD(순금외)",
       "chinese": "LLOYD（足金除外）",
@@ -3975,7 +3987,7 @@
       }
     },
     {
-      "id": "286",
+      "id": "287",
       "category": "珠宝&手表",
       "english": "LLOYD(순금)",
       "chinese": "LLOYD（足金）",
@@ -3991,7 +4003,7 @@
       }
     },
     {
-      "id": "287",
+      "id": "288",
       "category": "珠宝&手表",
       "english": "MANO DIAMOND",
       "chinese": "MANO DIAMOND",
@@ -4002,7 +4014,7 @@
       }
     },
     {
-      "id": "288",
+      "id": "289",
       "category": "珠宝&手表",
       "english": "MAMAN ET FILLE",
       "chinese": "MAMAN ET FILLE",
@@ -4014,7 +4026,7 @@
       }
     },
     {
-      "id": "289",
+      "id": "290",
       "category": "珠宝&手表",
       "english": "MESSIKA",
       "chinese": "梅西卡",
@@ -4027,7 +4039,7 @@
       }
     },
     {
-      "id": "290",
+      "id": "291",
       "category": "珠宝&手表",
       "english": "MIDO",
       "chinese": "美度",
@@ -4041,7 +4053,7 @@
       }
     },
     {
-      "id": "291",
+      "id": "292",
       "category": "珠宝&手表",
       "english": "MONTBLANC（有特殊SKU）",
       "chinese": "万宝龙",
@@ -4059,7 +4071,7 @@
       }
     },
     {
-      "id": "292",
+      "id": "293",
       "category": "珠宝&手表",
       "english": "OMEGA",
       "chinese": "欧米茄",
@@ -4076,7 +4088,7 @@
       }
     },
     {
-      "id": "293",
+      "id": "294",
       "category": "珠宝&手表",
       "english": "PIAGET",
       "chinese": "伯爵",
@@ -4092,7 +4104,7 @@
       }
     },
     {
-      "id": "294",
+      "id": "295",
       "category": "珠宝&手表",
       "english": "PANERAI",
       "chinese": "沛纳海",
@@ -4106,7 +4118,7 @@
       }
     },
     {
-      "id": "295",
+      "id": "296",
       "category": "珠宝&手表",
       "english": "PANDORA",
       "chinese": "潘多拉",
@@ -4118,7 +4130,7 @@
       }
     },
     {
-      "id": "296",
+      "id": "297",
       "category": "珠宝&手表",
       "english": "POMELLATO",
       "chinese": "宝曼兰朵",
@@ -4130,7 +4142,7 @@
       }
     },
     {
-      "id": "297",
+      "id": "298",
       "category": "珠宝&手表",
       "english": "QEELIN",
       "chinese": "麒麟",
@@ -4147,7 +4159,7 @@
       }
     },
     {
-      "id": "298",
+      "id": "299",
       "category": "珠宝&手表",
       "english": "ROLEX",
       "chinese": "劳力士",
@@ -4159,7 +4171,7 @@
       }
     },
     {
-      "id": "299",
+      "id": "300",
       "category": "珠宝&手表",
       "english": "RADO",
       "chinese": "雷达",
@@ -4173,7 +4185,7 @@
       }
     },
     {
-      "id": "300",
+      "id": "301",
       "category": "珠宝&手表",
       "english": "STONE HENGE",
       "chinese": "斯通亨奇",
@@ -4186,7 +4198,7 @@
       }
     },
     {
-      "id": "301",
+      "id": "302",
       "category": "珠宝&手表",
       "english": "SWAROVSKI",
       "chinese": "施华洛世奇",
@@ -4203,7 +4215,7 @@
       }
     },
     {
-      "id": "302",
+      "id": "303",
       "category": "珠宝&手表",
       "english": "SWATCH",
       "chinese": "斯沃琪",
@@ -4216,7 +4228,7 @@
       }
     },
     {
-      "id": "303",
+      "id": "304",
       "category": "珠宝&手表",
       "english": "TAG HEUER",
       "chinese": "泰格豪雅",
@@ -4227,7 +4239,7 @@
       }
     },
     {
-      "id": "304",
+      "id": "305",
       "category": "珠宝&手表",
       "english": "TISSOT",
       "chinese": "天梭",
@@ -4245,7 +4257,7 @@
       }
     },
     {
-      "id": "305",
+      "id": "306",
       "category": "珠宝&手表",
       "english": "TIFFANY",
       "chinese": "蒂芙尼(钻石 KNOT除外)",
@@ -4259,7 +4271,7 @@
       }
     },
     {
-      "id": "306",
+      "id": "307",
       "category": "珠宝&手表",
       "english": "TIFFANY (다이아)",
       "chinese": "蒂芙尼钻石",
@@ -4275,7 +4287,7 @@
       }
     },
     {
-      "id": "307",
+      "id": "308",
       "category": "珠宝&手表",
       "english": "TIFFANY\"KNOT\"",
       "chinese": "蒂芙尼KNOT珠宝绳结款",
@@ -4289,7 +4301,7 @@
       }
     },
     {
-      "id": "308",
+      "id": "309",
       "category": "珠宝&手表",
       "english": "V.CONSTANTIN",
       "chinese": "江诗丹顿",
@@ -4298,7 +4310,7 @@
       "rebates": {}
     },
     {
-      "id": "309",
+      "id": "310",
       "category": "珠宝&手表",
       "english": "VIVIENNE WESTWOOD",
       "chinese": "西太后",
@@ -4314,7 +4326,7 @@
       }
     },
     {
-      "id": "310",
+      "id": "311",
       "category": "珠宝&手表",
       "english": "제이에스티나",
       "chinese": "J.ESTINA",
@@ -4327,7 +4339,7 @@
       }
     },
     {
-      "id": "311",
+      "id": "312",
       "category": "进口服饰&包包",
       "english": "ALLSAINTS",
       "chinese": "ALLSAINTS",
@@ -4341,7 +4353,7 @@
       }
     },
     {
-      "id": "312",
+      "id": "313",
       "category": "进口服饰&包包",
       "english": "ASH",
       "chinese": "ASH",
@@ -4352,7 +4364,7 @@
       }
     },
     {
-      "id": "313",
+      "id": "314",
       "category": "进口服饰&包包",
       "english": "BARBOUR",
       "chinese": "BARBOUR",
@@ -4363,7 +4375,7 @@
       }
     },
     {
-      "id": "314",
+      "id": "315",
       "category": "进口服饰&包包",
       "english": "BALENCIAGA",
       "chinese": "巴黎世家",
@@ -4379,7 +4391,7 @@
       }
     },
     {
-      "id": "315",
+      "id": "316",
       "category": "进口服饰&包包",
       "english": "BURBERRY",
       "chinese": "巴宝莉",
@@ -4396,7 +4408,7 @@
       }
     },
     {
-      "id": "316",
+      "id": "317",
       "category": "进口服饰&包包",
       "english": "BALLY",
       "chinese": "巴利",
@@ -4412,7 +4424,7 @@
       }
     },
     {
-      "id": "317",
+      "id": "318",
       "category": "进口服饰&包包",
       "english": "B.VENETA",
       "chinese": "BV葆蝶家",
@@ -4428,7 +4440,7 @@
       }
     },
     {
-      "id": "318",
+      "id": "319",
       "category": "进口服饰&包包",
       "english": "BENETTON",
       "chinese": "BENETTON",
@@ -4439,7 +4451,7 @@
       }
     },
     {
-      "id": "319",
+      "id": "320",
       "category": "进口服饰&包包",
       "english": "C.DIOR",
       "chinese": "迪奥（男士除外）",
@@ -4455,7 +4467,7 @@
       }
     },
     {
-      "id": "320",
+      "id": "321",
       "category": "进口服饰&包包",
       "english": "DUVETICA",
       "chinese": "杜威迪嘉",
@@ -4467,7 +4479,7 @@
       }
     },
     {
-      "id": "321",
+      "id": "322",
       "category": "进口服饰&包包",
       "english": "CHANEL",
       "chinese": "香奈儿",
@@ -4477,13 +4489,13 @@
         "乐天明洞": 0.07,
         "乐天蚕室": 0.07,
         "新世界": 0.07,
-        "新罗": 0.05,
+        "新罗": 0.07,
         "釜山乐天": 0.06,
         "济州乐天": 0.09
       }
     },
     {
-      "id": "322",
+      "id": "323",
       "category": "进口服饰&包包",
       "english": "CHARRIOL",
       "chinese": "夏利豪",
@@ -4494,7 +4506,7 @@
       }
     },
     {
-      "id": "323",
+      "id": "324",
       "category": "进口服饰&包包",
       "english": "COMME DES GARCONS",
       "chinese": "川久保玲",
@@ -4507,7 +4519,7 @@
       }
     },
     {
-      "id": "324",
+      "id": "325",
       "category": "进口服饰&包包",
       "english": "COACH",
       "chinese": "蔻驰",
@@ -4523,7 +4535,7 @@
       }
     },
     {
-      "id": "325",
+      "id": "326",
       "category": "进口服饰&包包",
       "english": "CELINE",
       "chinese": "塞琳",
@@ -4538,7 +4550,7 @@
       }
     },
     {
-      "id": "326",
+      "id": "327",
       "category": "进口服饰&包包",
       "english": "CANADA GOOSE",
       "chinese": "加拿大鹅",
@@ -4552,7 +4564,7 @@
       }
     },
     {
-      "id": "327",
+      "id": "328",
       "category": "进口服饰&包包",
       "english": "CK BAG",
       "chinese": "CK包",
@@ -4565,7 +4577,7 @@
       }
     },
     {
-      "id": "328",
+      "id": "329",
       "category": "进口服饰&包包",
       "english": "COUNTY OF MILAN",
       "chinese": "COUNTY OF MILAN",
@@ -4576,7 +4588,7 @@
       }
     },
     {
-      "id": "329",
+      "id": "330",
       "category": "进口服饰&包包",
       "english": "DIOR HOMME",
       "chinese": "迪奥男士",
@@ -4588,7 +4600,7 @@
       }
     },
     {
-      "id": "330",
+      "id": "331",
       "category": "进口服饰&包包",
       "english": "ECCO",
       "chinese": "爱步",
@@ -4600,7 +4612,7 @@
       }
     },
     {
-      "id": "331",
+      "id": "332",
       "category": "进口服饰&包包",
       "english": "ECCO 29.5%이상 할인상품",
       "chinese": "爱步 折扣大于等于29.5%的产品",
@@ -4611,7 +4623,7 @@
       }
     },
     {
-      "id": "332",
+      "id": "333",
       "category": "进口服饰&包包",
       "english": "FENDI",
       "chinese": "芬迪",
@@ -4627,7 +4639,7 @@
       }
     },
     {
-      "id": "333",
+      "id": "334",
       "category": "进口服饰&包包",
       "english": "FURLA",
       "chinese": "FURLA",
@@ -4638,7 +4650,7 @@
       }
     },
     {
-      "id": "334",
+      "id": "335",
       "category": "进口服饰&包包",
       "english": "GUCCI",
       "chinese": "古驰",
@@ -4653,7 +4665,7 @@
       }
     },
     {
-      "id": "335",
+      "id": "336",
       "category": "进口服饰&包包",
       "english": "지포어",
       "chinese": "G/FORE",
@@ -4664,7 +4676,7 @@
       }
     },
     {
-      "id": "336",
+      "id": "337",
       "category": "进口服饰&包包",
       "english": "GOLDEN GOOSE",
       "chinese": "黄金鹅",
@@ -4678,7 +4690,7 @@
       }
     },
     {
-      "id": "337",
+      "id": "338",
       "category": "进口服饰&包包",
       "english": "HERMES LLG",
       "chinese": "爱马仕（包包）",
@@ -4695,7 +4707,7 @@
       }
     },
     {
-      "id": "338",
+      "id": "339",
       "category": "进口服饰&包包",
       "english": "HERMES (기타)",
       "chinese": "爱马仕其它(包除外,仅限专柜)",
@@ -4713,7 +4725,7 @@
       }
     },
     {
-      "id": "339",
+      "id": "340",
       "category": "进口服饰&包包",
       "english": "HUGO BOSS",
       "chinese": "雨果博斯",
@@ -4724,7 +4736,7 @@
       }
     },
     {
-      "id": "340",
+      "id": "341",
       "category": "进口服饰&包包",
       "english": "HELEN KAMINSKI",
       "chinese": "HELEN KAMINSKI",
@@ -4735,7 +4747,7 @@
       }
     },
     {
-      "id": "341",
+      "id": "342",
       "category": "进口服饰&包包",
       "english": "JIMMY CHOO",
       "chinese": "周仰杰",
@@ -4743,13 +4755,13 @@
       "discount": 0.9,
       "rebates": {
         "乐天明洞": 0.1,
-        "乐天蚕室": 0.0,
+        "乐天蚕室": 0.1,
         "新世界": 0.11,
         "济州乐天": 0.09
       }
     },
     {
-      "id": "342",
+      "id": "343",
       "category": "进口服饰&包包",
       "english": "KEEN",
       "chinese": "KEEN",
@@ -4761,7 +4773,7 @@
       }
     },
     {
-      "id": "343",
+      "id": "344",
       "category": "进口服饰&包包",
       "english": "KIPLING",
       "chinese": "KIPLING",
@@ -4772,7 +4784,7 @@
       }
     },
     {
-      "id": "344",
+      "id": "345",
       "category": "进口服饰&包包",
       "english": "KITON",
       "chinese": "KITON",
@@ -4783,7 +4795,7 @@
       }
     },
     {
-      "id": "345",
+      "id": "346",
       "category": "进口服饰&包包",
       "english": "LA COUSETTE",
       "chinese": "LA COUSETTE",
@@ -4794,7 +4806,7 @@
       }
     },
     {
-      "id": "346",
+      "id": "347",
       "category": "进口服饰&包包",
       "english": "LESPORTSAC",
       "chinese": "LESPORTSAC",
@@ -4805,7 +4817,7 @@
       }
     },
     {
-      "id": "347",
+      "id": "348",
       "category": "进口服饰&包包",
       "english": "LOUIS VUITTON",
       "chinese": "路易威登",
@@ -4821,7 +4833,7 @@
       }
     },
     {
-      "id": "348",
+      "id": "349",
       "category": "进口服饰&包包",
       "english": "LOEWE SCARF",
       "chinese": "罗意威 围巾",
@@ -4836,7 +4848,7 @@
       }
     },
     {
-      "id": "349",
+      "id": "350",
       "category": "进口服饰&包包",
       "english": "LOEWE SCARF 外",
       "chinese": "罗意威 围巾除外",
@@ -4851,7 +4863,7 @@
       }
     },
     {
-      "id": "350",
+      "id": "351",
       "category": "进口服饰&包包",
       "english": "LOEWE MARKDOWN",
       "chinese": "罗意威MARKDOWN产品",
@@ -4864,7 +4876,7 @@
       }
     },
     {
-      "id": "351",
+      "id": "352",
       "category": "进口服饰&包包",
       "english": "LONGCHAMP",
       "chinese": "珑骧",
@@ -4882,7 +4894,7 @@
       }
     },
     {
-      "id": "352",
+      "id": "353",
       "category": "进口服饰&包包",
       "english": "MULBERRY",
       "chinese": "玛珀利",
@@ -4894,7 +4906,7 @@
       }
     },
     {
-      "id": "353",
+      "id": "354",
       "category": "进口服饰&包包",
       "english": "MANDARINA DUCK S.P.A",
       "chinese": "MANDARINA DUCK S.P.A",
@@ -4905,7 +4917,7 @@
       }
     },
     {
-      "id": "354",
+      "id": "355",
       "category": "进口服饰&包包",
       "english": "META",
       "chinese": "META",
@@ -4916,7 +4928,7 @@
       }
     },
     {
-      "id": "355",
+      "id": "356",
       "category": "进口服饰&包包",
       "english": "MONCLER",
       "chinese": "蒙口",
@@ -4931,7 +4943,7 @@
       }
     },
     {
-      "id": "356",
+      "id": "357",
       "category": "进口服饰&包包",
       "english": "MAX MARA",
       "chinese": "麦丝玛拉",
@@ -4946,7 +4958,7 @@
       }
     },
     {
-      "id": "357",
+      "id": "358",
       "category": "进口服饰&包包",
       "english": "MIU MIU",
       "chinese": "缪缪",
@@ -4961,7 +4973,7 @@
       }
     },
     {
-      "id": "358",
+      "id": "359",
       "category": "进口服饰&包包",
       "english": "MICHAEL KORS",
       "chinese": "迈克高仕",
@@ -4976,7 +4988,7 @@
       }
     },
     {
-      "id": "359",
+      "id": "360",
       "category": "进口服饰&包包",
       "english": "MISSONI",
       "chinese": "MISSONI",
@@ -4987,7 +4999,7 @@
       }
     },
     {
-      "id": "360",
+      "id": "361",
       "category": "进口服饰&包包",
       "english": "MIKIHOUSE",
       "chinese": "MIKIHOUSE",
@@ -5000,7 +5012,7 @@
       }
     },
     {
-      "id": "361",
+      "id": "362",
       "category": "进口服饰&包包",
       "english": "MOSCHINO",
       "chinese": "MOSCHINO",
@@ -5015,7 +5027,7 @@
       }
     },
     {
-      "id": "362",
+      "id": "363",
       "category": "进口服饰&包包",
       "english": "MAMMUT FASHION",
       "chinese": "MAMMUT FASHION",
@@ -5027,7 +5039,7 @@
       }
     },
     {
-      "id": "363",
+      "id": "364",
       "category": "进口服饰&包包",
       "english": "LOVE MOSCHINO",
       "chinese": "LOVE MOSCHINO",
@@ -5038,7 +5050,7 @@
       }
     },
     {
-      "id": "364",
+      "id": "365",
       "category": "进口服饰&包包",
       "english": "MYRITZ",
       "chinese": "MYRITZ",
@@ -5049,7 +5061,7 @@
       }
     },
     {
-      "id": "365",
+      "id": "366",
       "category": "进口服饰&包包",
       "english": "NOMAKA",
       "chinese": "NOMAKA",
@@ -5061,7 +5073,7 @@
       }
     },
     {
-      "id": "366",
+      "id": "367",
       "category": "进口服饰&包包",
       "english": "PATAGONIA",
       "chinese": "PATAGONIA",
@@ -5074,7 +5086,7 @@
       }
     },
     {
-      "id": "367",
+      "id": "368",
       "category": "进口服饰&包包",
       "english": "PRADA",
       "chinese": "普拉达",
@@ -5090,7 +5102,7 @@
       }
     },
     {
-      "id": "368",
+      "id": "369",
       "category": "进口服饰&包包",
       "english": "SKECHERS",
       "chinese": "SKECHERS",
@@ -5101,7 +5113,7 @@
       }
     },
     {
-      "id": "369",
+      "id": "370",
       "category": "进口服饰&包包",
       "english": "SAMSONITE",
       "chinese": "SAMSONITE",
@@ -5112,7 +5124,7 @@
       }
     },
     {
-      "id": "370",
+      "id": "371",
       "category": "进口服饰&包包",
       "english": "ST.DUPONT",
       "chinese": "都彭",
@@ -5125,7 +5137,7 @@
       }
     },
     {
-      "id": "371",
+      "id": "372",
       "category": "进口服饰&包包",
       "english": "S.FERRAGAMO",
       "chinese": "菲拉格慕",
@@ -5144,7 +5156,7 @@
       }
     },
     {
-      "id": "372",
+      "id": "373",
       "category": "进口服饰&包包",
       "english": "SAINT LAURENT",
       "chinese": "圣罗兰",
@@ -5161,7 +5173,7 @@
       }
     },
     {
-      "id": "373",
+      "id": "374",
       "category": "进口服饰&包包",
       "english": "STUART WEITZMAN",
       "chinese": "思缇韦曼",
@@ -5172,7 +5184,7 @@
       }
     },
     {
-      "id": "374",
+      "id": "375",
       "category": "进口服饰&包包",
       "english": "THE BLANC",
       "chinese": "THE BLANC",
@@ -5183,7 +5195,7 @@
       }
     },
     {
-      "id": "375",
+      "id": "376",
       "category": "进口服饰&包包",
       "english": "TORY BURCH",
       "chinese": "汤丽柏琦",
@@ -5201,7 +5213,7 @@
       }
     },
     {
-      "id": "376",
+      "id": "377",
       "category": "进口服饰&包包",
       "english": "TORY BURCH 29.5%이상 할인상품",
       "chinese": "汤丽柏琦折扣大于等于29.5%的产品",
@@ -5215,7 +5227,7 @@
       }
     },
     {
-      "id": "377",
+      "id": "378",
       "category": "进口服饰&包包",
       "english": "THOM BROWNE",
       "chinese": "汤姆·布朗",
@@ -5226,7 +5238,7 @@
       }
     },
     {
-      "id": "378",
+      "id": "379",
       "category": "进口服饰&包包",
       "english": "TOD'S",
       "chinese": "托德斯",
@@ -5239,7 +5251,7 @@
       }
     },
     {
-      "id": "379",
+      "id": "380",
       "category": "进口服饰&包包",
       "english": "TUMI",
       "chinese": "TUMI",
@@ -5253,7 +5265,7 @@
       }
     },
     {
-      "id": "380",
+      "id": "381",
       "category": "进口服饰&包包",
       "english": "UGG",
       "chinese": "UGG",
@@ -5267,7 +5279,7 @@
       }
     },
     {
-      "id": "381",
+      "id": "382",
       "category": "进口服饰&包包",
       "english": "VANTILUX BTQ",
       "chinese": "VANTILUX BTQ",
@@ -5278,7 +5290,7 @@
       }
     },
     {
-      "id": "382",
+      "id": "383",
       "category": "进口服饰&包包",
       "english": "VALENTINO",
       "chinese": "华伦天奴",
@@ -5290,7 +5302,7 @@
       }
     },
     {
-      "id": "383",
+      "id": "384",
       "category": "进口服饰&包包",
       "english": "ROGER VIVIER",
       "chinese": "RV",
@@ -5303,7 +5315,7 @@
       }
     },
     {
-      "id": "384",
+      "id": "385",
       "category": "本土服饰&包包",
       "english": "ACME DE LA VIE",
       "chinese": "ADLV",
@@ -5321,7 +5333,7 @@
       }
     },
     {
-      "id": "385",
+      "id": "386",
       "category": "本土服饰&包包",
       "english": "아카이브앱크",
       "chinese": "archive-epke",
@@ -5332,7 +5344,7 @@
       }
     },
     {
-      "id": "386",
+      "id": "387",
       "category": "本土服饰&包包",
       "english": "ADER ERROR",
       "chinese": "ADER ERROR",
@@ -5344,7 +5356,7 @@
       }
     },
     {
-      "id": "387",
+      "id": "388",
       "category": "本土服饰&包包",
       "english": "APRCH SEOUL",
       "chinese": "APRCH SEOUL",
@@ -5355,7 +5367,7 @@
       }
     },
     {
-      "id": "388",
+      "id": "389",
       "category": "本土服饰&包包",
       "english": "비비씨어스",
       "chinese": "BBC EARTH",
@@ -5367,7 +5379,7 @@
       }
     },
     {
-      "id": "389",
+      "id": "390",
       "category": "本土服饰&包包",
       "english": "BEENTRILL",
       "chinese": "BEENTRILL",
@@ -5378,7 +5390,7 @@
       }
     },
     {
-      "id": "390",
+      "id": "391",
       "category": "本土服饰&包包",
       "english": "BROWNBREATH",
       "chinese": "BROWNBREATH",
@@ -5389,7 +5401,7 @@
       }
     },
     {
-      "id": "391",
+      "id": "392",
       "category": "本土服饰&包包",
       "english": "BLACK YAK",
       "chinese": "BLACK YAK",
@@ -5400,7 +5412,7 @@
       }
     },
     {
-      "id": "392",
+      "id": "393",
       "category": "本土服饰&包包",
       "english": "커버낫",
       "chinese": "COVERNAT",
@@ -5415,7 +5427,7 @@
       }
     },
     {
-      "id": "393",
+      "id": "394",
       "category": "本土服饰&包包",
       "english": "COLUMBIA_K",
       "chinese": "COLUMBIA_K",
@@ -5426,7 +5438,7 @@
       }
     },
     {
-      "id": "394",
+      "id": "395",
       "category": "本土服饰&包包",
       "english": "다이닛",
       "chinese": "DEINET",
@@ -5437,7 +5449,7 @@
       }
     },
     {
-      "id": "395",
+      "id": "396",
       "category": "本土服饰&包包",
       "english": "DISCOVERY",
       "chinese": "DISCOVERY",
@@ -5451,7 +5463,7 @@
       }
     },
     {
-      "id": "396",
+      "id": "397",
       "category": "本土服饰&包包",
       "english": "DIADORA",
       "chinese": "DIADORA",
@@ -5462,7 +5474,7 @@
       }
     },
     {
-      "id": "397",
+      "id": "398",
       "category": "本土服饰&包包",
       "english": "DIADORA29.5%이상 할인상품",
       "chinese": "DIADORA折扣大于等于29.5%的产品",
@@ -5473,7 +5485,7 @@
       }
     },
     {
-      "id": "398",
+      "id": "399",
       "category": "本土服饰&包包",
       "english": "EIDER",
       "chinese": "EIDER",
@@ -5485,7 +5497,7 @@
       }
     },
     {
-      "id": "399",
+      "id": "400",
       "category": "本土服饰&包包",
       "english": "EVISU",
       "chinese": "福神",
@@ -5504,7 +5516,7 @@
       }
     },
     {
-      "id": "400",
+      "id": "401",
       "category": "本土服饰&包包",
       "english": "FALLETT",
       "chinese": "FALLETT",
@@ -5515,7 +5527,7 @@
       }
     },
     {
-      "id": "401",
+      "id": "402",
       "category": "本土服饰&包包",
       "english": "FILA",
       "chinese": "斐乐",
@@ -5531,7 +5543,7 @@
       }
     },
     {
-      "id": "402",
+      "id": "403",
       "category": "本土服饰&包包",
       "english": "FILA(P)",
       "chinese": "斐乐（P或2）",
@@ -5546,7 +5558,7 @@
       }
     },
     {
-      "id": "403",
+      "id": "404",
       "category": "本土服饰&包包",
       "english": "FILA KIDS",
       "chinese": "斐乐儿童",
@@ -5557,7 +5569,7 @@
       }
     },
     {
-      "id": "404",
+      "id": "405",
       "category": "本土服饰&包包",
       "english": "FILA SOCKS",
       "chinese": "斐乐袜子",
@@ -5568,7 +5580,7 @@
       }
     },
     {
-      "id": "405",
+      "id": "406",
       "category": "本土服饰&包包",
       "english": "FIND KAPOOR",
       "chinese": "FIND KAPOOR",
@@ -5579,7 +5591,7 @@
       }
     },
     {
-      "id": "406",
+      "id": "407",
       "category": "本土服饰&包包",
       "english": "FILLUMINATE",
       "chinese": "FILLUMINATE",
@@ -5591,7 +5603,7 @@
       }
     },
     {
-      "id": "407",
+      "id": "408",
       "category": "本土服饰&包包",
       "english": "FRUIT OF THE LOOM",
       "chinese": "FRUIT OF THE LOOM",
@@ -5602,7 +5614,7 @@
       }
     },
     {
-      "id": "408",
+      "id": "409",
       "category": "本土服饰&包包",
       "english": "GUESS",
       "chinese": "GUESS",
@@ -5614,7 +5626,7 @@
       }
     },
     {
-      "id": "409",
+      "id": "410",
       "category": "本土服饰&包包",
       "english": "HAGOHAUS",
       "chinese": "HAGOHAUS",
@@ -5625,7 +5637,7 @@
       }
     },
     {
-      "id": "410",
+      "id": "411",
       "category": "本土服饰&包包",
       "english": "HONDA",
       "chinese": "HONDA",
@@ -5636,7 +5648,7 @@
       }
     },
     {
-      "id": "411",
+      "id": "412",
       "category": "本土服饰&包包",
       "english": "JELEVE",
       "chinese": "JELEVE",
@@ -5648,7 +5660,7 @@
       }
     },
     {
-      "id": "412",
+      "id": "413",
       "category": "本土服饰&包包",
       "english": "JUNHE",
       "chinese": "JUNHE",
@@ -5659,7 +5671,7 @@
       }
     },
     {
-      "id": "413",
+      "id": "414",
       "category": "本土服饰&包包",
       "english": "김해김",
       "chinese": "KIMHEKIM",
@@ -5670,7 +5682,7 @@
       }
     },
     {
-      "id": "414",
+      "id": "415",
       "category": "本土服饰&包包",
       "english": "KIRSH",
       "chinese": "KIRSH",
@@ -5681,7 +5693,7 @@
       }
     },
     {
-      "id": "415",
+      "id": "416",
       "category": "本土服饰&包包",
       "english": "KODAK APPAREL",
       "chinese": "柯达（或2或P）",
@@ -5693,7 +5705,7 @@
       }
     },
     {
-      "id": "416",
+      "id": "417",
       "category": "本土服饰&包包",
       "english": "KENZO",
       "chinese": "KENZO",
@@ -5705,7 +5717,7 @@
       }
     },
     {
-      "id": "417",
+      "id": "418",
       "category": "本土服饰&包包",
       "english": "LACOSTE",
       "chinese": "法国鳄鱼",
@@ -5722,7 +5734,7 @@
       }
     },
     {
-      "id": "418",
+      "id": "419",
       "category": "本土服饰&包包",
       "english": "LEMEME",
       "chinese": "LEMEME",
@@ -5734,7 +5746,7 @@
       }
     },
     {
-      "id": "419",
+      "id": "420",
       "category": "本土服饰&包包",
       "english": "라이프워크",
       "chinese": "LIFE WORK",
@@ -5746,7 +5758,7 @@
       }
     },
     {
-      "id": "420",
+      "id": "421",
       "category": "本土服饰&包包",
       "english": "락피쉬웨더웨어",
       "chinese": "ROCKFISH WEATHERWEAR",
@@ -5757,7 +5769,7 @@
       }
     },
     {
-      "id": "421",
+      "id": "422",
       "category": "本土服饰&包包",
       "english": "마리끌레르",
       "chinese": "Marie claire",
@@ -5768,7 +5780,7 @@
       }
     },
     {
-      "id": "422",
+      "id": "423",
       "category": "本土服饰&包包",
       "english": "MCM(토산)",
       "chinese": "MCM（本土）",
@@ -5786,7 +5798,7 @@
       }
     },
     {
-      "id": "423",
+      "id": "424",
       "category": "本土服饰&包包",
       "english": "MLB",
       "chinese": "MLB",
@@ -5804,7 +5816,7 @@
       }
     },
     {
-      "id": "424",
+      "id": "425",
       "category": "本土服饰&包包",
       "english": "MLB KIDS",
       "chinese": "MLB儿童",
@@ -5821,7 +5833,7 @@
       }
     },
     {
-      "id": "425",
+      "id": "426",
       "category": "本土服饰&包包",
       "english": "M PLAYGROUND",
       "chinese": "M PLAYGROUND",
@@ -5832,7 +5844,7 @@
       }
     },
     {
-      "id": "426",
+      "id": "427",
       "category": "本土服饰&包包",
       "english": "미야앤솔",
       "chinese": "MIYANSOL",
@@ -5845,7 +5857,7 @@
       }
     },
     {
-      "id": "427",
+      "id": "428",
       "category": "本土服饰&包包",
       "english": "MUSINSA",
       "chinese": "MUSINSA",
@@ -5856,7 +5868,7 @@
       }
     },
     {
-      "id": "428",
+      "id": "429",
       "category": "本土服饰&包包",
       "english": "NERDY",
       "chinese": "NERDY",
@@ -5867,7 +5879,7 @@
       }
     },
     {
-      "id": "429",
+      "id": "430",
       "category": "本土服饰&包包",
       "english": "NEW ERA",
       "chinese": "NEW ERA",
@@ -5881,7 +5893,7 @@
       }
     },
     {
-      "id": "430",
+      "id": "431",
       "category": "本土服饰&包包",
       "english": "누크피터",
       "chinese": "NUUKFITTER",
@@ -5892,7 +5904,7 @@
       }
     },
     {
-      "id": "431",
+      "id": "432",
       "category": "本土服饰&包包",
       "english": "노스페이스",
       "chinese": "北面",
@@ -5906,7 +5918,7 @@
       }
     },
     {
-      "id": "432",
+      "id": "433",
       "category": "本土服饰&包包",
       "english": "NORTH FACE(P或2）",
       "chinese": "北面(P或2）",
@@ -5918,7 +5930,7 @@
       }
     },
     {
-      "id": "433",
+      "id": "434",
       "category": "本土服饰&包包",
       "english": "NORTH FACE KIDS（或P或2）",
       "chinese": "北面儿童（或P或2）",
@@ -5929,7 +5941,7 @@
       }
     },
     {
-      "id": "434",
+      "id": "435",
       "category": "本土服饰&包包",
       "english": "RONRON",
       "chinese": "RONRON",
@@ -5940,7 +5952,7 @@
       }
     },
     {
-      "id": "435",
+      "id": "436",
       "category": "本土服饰&包包",
       "english": "ROEM",
       "chinese": "ROEM",
@@ -5951,7 +5963,7 @@
       }
     },
     {
-      "id": "436",
+      "id": "437",
       "category": "本土服饰&包包",
       "english": "SATUR",
       "chinese": "SATUR",
@@ -5964,7 +5976,7 @@
       }
     },
     {
-      "id": "437",
+      "id": "438",
       "category": "本土服饰&包包",
       "english": "스파오",
       "chinese": "SPAO",
@@ -5975,7 +5987,7 @@
       }
     },
     {
-      "id": "438",
+      "id": "439",
       "category": "本土服饰&包包",
       "english": "WRANGLER",
       "chinese": "WRANGLER",
@@ -5986,7 +5998,7 @@
       }
     },
     {
-      "id": "439",
+      "id": "440",
       "category": "本土服饰&包包",
       "english": "WACKY WILLY",
       "chinese": "WACKY WILLY",
@@ -6003,7 +6015,7 @@
       }
     },
     {
-      "id": "440",
+      "id": "441",
       "category": "本土服饰&包包",
       "english": "WHOAU",
       "chinese": "WHOAU",
@@ -6018,7 +6030,7 @@
       }
     },
     {
-      "id": "441",
+      "id": "442",
       "category": "本土服饰&包包",
       "english": "내셔널지오그래픽",
       "chinese": "国家地理",
@@ -6032,7 +6044,7 @@
       }
     },
     {
-      "id": "442",
+      "id": "443",
       "category": "本土服饰&包包",
       "english": "리",
       "chinese": "LEE",
@@ -6046,7 +6058,7 @@
       }
     },
     {
-      "id": "443",
+      "id": "444",
       "category": "本土服饰&包包",
       "english": "LEE KIDS",
       "chinese": "LEE儿童",
@@ -6057,7 +6069,7 @@
       }
     },
     {
-      "id": "444",
+      "id": "445",
       "category": "本土服饰&包包",
       "english": "마리떼프랑소와저버",
       "chinese": "MARITHE FRANCOIS GIRBAUD",
@@ -6073,7 +6085,7 @@
       }
     },
     {
-      "id": "445",
+      "id": "446",
       "category": "本土服饰&包包",
       "english": "마뗑킴",
       "chinese": "MATIN KIM",
@@ -6084,7 +6096,7 @@
       }
     },
     {
-      "id": "446",
+      "id": "447",
       "category": "本土服饰&包包",
       "english": "무신사_핍스",
       "chinese": "PHYPS",
@@ -6096,7 +6108,7 @@
       }
     },
     {
-      "id": "447",
+      "id": "448",
       "category": "本土服饰&包包",
       "english": "무신사_예일",
       "chinese": "YALE",
@@ -6109,7 +6121,7 @@
       }
     },
     {
-      "id": "448",
+      "id": "449",
       "category": "本土服饰&包包",
       "english": "무신사_엠엠엘지",
       "chinese": "MMLG",
@@ -6120,7 +6132,7 @@
       }
     },
     {
-      "id": "449",
+      "id": "450",
       "category": "本土服饰&包包",
       "english": "무신사_코드그라피",
       "chinese": "CODE GRAPHY",
@@ -6131,7 +6143,7 @@
       }
     },
     {
-      "id": "450",
+      "id": "451",
       "category": "本土服饰&包包",
       "english": "마크곤잘레스",
       "chinese": "MARK GONZALES",
@@ -6143,7 +6155,7 @@
       }
     },
     {
-      "id": "451",
+      "id": "452",
       "category": "本土服饰&包包",
       "english": "SERGIO TACCHINI",
       "chinese": "SERGIO TACCHINI",
@@ -6154,7 +6166,7 @@
       }
     },
     {
-      "id": "452",
+      "id": "453",
       "category": "本土服饰&包包",
       "english": "슈퍼드라이",
       "chinese": "SUPERDRY",
@@ -6167,7 +6179,7 @@
       }
     },
     {
-      "id": "453",
+      "id": "454",
       "category": "本土服饰&包包",
       "english": "스노우피크",
       "chinese": "Snowpeak",
@@ -6183,7 +6195,7 @@
       }
     },
     {
-      "id": "454",
+      "id": "455",
       "category": "本土服饰&包包",
       "english": "TALLI",
       "chinese": "TALLI",
@@ -6194,7 +6206,7 @@
       }
     },
     {
-      "id": "455",
+      "id": "456",
       "category": "本土服饰&包包",
       "english": "THE HANDSOME",
       "chinese": "THE HANDSOME",
@@ -6205,7 +6217,7 @@
       }
     },
     {
-      "id": "456",
+      "id": "457",
       "category": "本土服饰&包包",
       "english": "육심원",
       "chinese": "陆心媛",
@@ -6217,7 +6229,7 @@
       }
     },
     {
-      "id": "457",
+      "id": "458",
       "category": "本土服饰&包包",
       "english": "뉴발란스 키즈",
       "chinese": "新百伦儿童",
@@ -6228,7 +6240,7 @@
       }
     },
     {
-      "id": "458",
+      "id": "459",
       "category": "本土服饰&包包",
       "english": "VESTIRYA",
       "chinese": "VESTIRYA",
@@ -6239,7 +6251,7 @@
       }
     },
     {
-      "id": "459",
+      "id": "460",
       "category": "本土服饰&包包",
       "english": "웰던",
       "chinese": "WELLDONE",
@@ -6250,7 +6262,7 @@
       }
     },
     {
-      "id": "460",
+      "id": "461",
       "category": "本土服饰&包包",
       "english": "잔망루피",
       "chinese": "ZANMANG LOOPY",
@@ -6266,7 +6278,7 @@
       }
     },
     {
-      "id": "461",
+      "id": "462",
       "category": "眼镜",
       "english": "B.VENETA2 EYE",
       "chinese": "葆蝶家眼镜",
@@ -6278,7 +6290,7 @@
       }
     },
     {
-      "id": "462",
+      "id": "463",
       "category": "眼镜",
       "english": "BALENCIAGA2 EYE",
       "chinese": "巴黎世家眼镜",
@@ -6290,7 +6302,7 @@
       }
     },
     {
-      "id": "463",
+      "id": "464",
       "category": "眼镜",
       "english": "BURBERRY EYE",
       "chinese": "巴宝莉眼镜",
@@ -6302,7 +6314,7 @@
       }
     },
     {
-      "id": "464",
+      "id": "465",
       "category": "眼镜",
       "english": "BYWP EYE",
       "chinese": "BYWP眼镜",
@@ -6313,11 +6325,11 @@
       }
     },
     {
-      "id": "465",
+      "id": "466",
       "category": "眼镜",
       "english": "C.DIOR3 EYE",
       "chinese": "迪奥眼镜",
-      "remark": "",
+      "remark": "现代有特殊SKU，详见Rules",
       "discount": null,
       "rebates": {
         "新世界": 0.22,
@@ -6326,7 +6338,7 @@
       }
     },
     {
-      "id": "466",
+      "id": "467",
       "category": "眼镜",
       "english": "CARTIER EYE",
       "chinese": "卡地亚眼镜",
@@ -6338,7 +6350,7 @@
       }
     },
     {
-      "id": "467",
+      "id": "468",
       "category": "眼镜",
       "english": "FENDI3 EYE",
       "chinese": "芬迪眼镜",
@@ -6351,7 +6363,7 @@
       }
     },
     {
-      "id": "468",
+      "id": "469",
       "category": "眼镜",
       "english": "FOUR NINES EYE",
       "chinese": "FOUR NINES眼镜",
@@ -6362,7 +6374,7 @@
       }
     },
     {
-      "id": "469",
+      "id": "470",
       "category": "眼镜",
       "english": "GENTLE MONSTER",
       "chinese": "GM眼镜",
@@ -6379,7 +6391,7 @@
       }
     },
     {
-      "id": "470",
+      "id": "471",
       "category": "眼镜",
       "english": "GUCCI2 EYE",
       "chinese": "古驰眼镜",
@@ -6391,7 +6403,7 @@
       }
     },
     {
-      "id": "471",
+      "id": "472",
       "category": "眼镜",
       "english": "LASH EYE",
       "chinese": "LASH眼镜",
@@ -6402,7 +6414,7 @@
       }
     },
     {
-      "id": "472",
+      "id": "473",
       "category": "眼镜",
       "english": "MIUMIU EYE",
       "chinese": "缪缪眼镜",
@@ -6415,7 +6427,7 @@
       }
     },
     {
-      "id": "473",
+      "id": "474",
       "category": "眼镜",
       "english": "MONTBLANC EYE",
       "chinese": "万宝龙眼镜",
@@ -6427,7 +6439,7 @@
       }
     },
     {
-      "id": "474",
+      "id": "475",
       "category": "眼镜",
       "english": "OAKLEY EYE",
       "chinese": "OAKLEY眼镜",
@@ -6440,7 +6452,7 @@
       }
     },
     {
-      "id": "475",
+      "id": "476",
       "category": "眼镜",
       "english": "PRADA EYE",
       "chinese": "普拉达眼镜",
@@ -6452,7 +6464,7 @@
       }
     },
     {
-      "id": "476",
+      "id": "477",
       "category": "眼镜",
       "english": "RAY BAN EYE",
       "chinese": "RAY BAN眼镜",
@@ -6464,7 +6476,7 @@
       }
     },
     {
-      "id": "477",
+      "id": "478",
       "category": "眼镜",
       "english": "PAUL SMITH EYE",
       "chinese": "PAUL SMITH眼镜",
@@ -6476,7 +6488,7 @@
       }
     },
     {
-      "id": "478",
+      "id": "479",
       "category": "眼镜",
       "english": "S.FERRAGAMO EYE",
       "chinese": "菲拉格慕眼镜",
@@ -6488,11 +6500,11 @@
       }
     },
     {
-      "id": "479",
+      "id": "480",
       "category": "眼镜",
       "english": "CELINE3 EYE",
       "chinese": "塞琳眼镜",
-      "remark": "",
+      "remark": "现代有特殊SKU，详见Rules",
       "discount": null,
       "rebates": {
         "新世界": 0.21,
@@ -6501,7 +6513,7 @@
       }
     },
     {
-      "id": "480",
+      "id": "481",
       "category": "眼镜",
       "english": "SAINT LAURENT2 EYE",
       "chinese": "圣罗兰眼镜",
@@ -6513,7 +6525,7 @@
       }
     },
     {
-      "id": "481",
+      "id": "482",
       "category": "眼镜",
       "english": "TOM FORD3 EYE",
       "chinese": "TF眼镜",
@@ -6524,7 +6536,7 @@
       }
     },
     {
-      "id": "482",
+      "id": "483",
       "category": "眼镜",
       "english": "META EYE",
       "chinese": "META眼镜",
@@ -6535,11 +6547,11 @@
       }
     },
     {
-      "id": "484",
+      "id": "485",
       "category": "烟",
       "english": "IQOS HEET",
       "chinese": "IQOS HEET",
-      "remark": "现代仅原价购买",
+      "remark": "",
       "discount": null,
       "rebates": {
         "新世界": 0.13,
@@ -6547,7 +6559,7 @@
       }
     },
     {
-      "id": "485",
+      "id": "486",
       "category": "烟",
       "english": "PMI TOBACCO",
       "chinese": "TEREA烟弹",
@@ -6562,7 +6574,7 @@
       }
     },
     {
-      "id": "486",
+      "id": "487",
       "category": "烟",
       "english": "C.TOBACCO(GONI)",
       "chinese": "C.TOBACCO(GONI)",
@@ -6573,7 +6585,7 @@
       }
     },
     {
-      "id": "487",
+      "id": "488",
       "category": "烟",
       "english": "CHUNGHWA",
       "chinese": "中华",
@@ -6586,7 +6598,7 @@
       }
     },
     {
-      "id": "488",
+      "id": "489",
       "category": "烟",
       "english": "DAVIDOFF CIGAR",
       "chinese": "DAVIDOFF CIGAR",
@@ -6597,7 +6609,7 @@
       }
     },
     {
-      "id": "489",
+      "id": "490",
       "category": "烟",
       "english": "DW TOBACCO",
       "chinese": "DW TOBACCO",
@@ -6608,7 +6620,7 @@
       }
     },
     {
-      "id": "490",
+      "id": "491",
       "category": "烟",
       "english": "케이베이프",
       "chinese": "K-VAPE",
@@ -6619,7 +6631,7 @@
       }
     },
     {
-      "id": "491",
+      "id": "492",
       "category": "烟",
       "english": "룩트",
       "chinese": "LOOKT / RELX",
@@ -6630,7 +6642,7 @@
       }
     },
     {
-      "id": "492",
+      "id": "493",
       "category": "烟",
       "english": "HABANOS CIGAR",
       "chinese": "HABANOS CIGAR",
@@ -6641,7 +6653,7 @@
       }
     },
     {
-      "id": "493",
+      "id": "494",
       "category": "烟",
       "english": "JTI",
       "chinese": "JTI",
@@ -6654,7 +6666,7 @@
       }
     },
     {
-      "id": "494",
+      "id": "495",
       "category": "烟",
       "english": "KT&G CIGAR",
       "chinese": "KT&G CIGAR",
@@ -6665,7 +6677,7 @@
       }
     },
     {
-      "id": "495",
+      "id": "496",
       "category": "烟",
       "english": "KT&G",
       "chinese": "KT&G卷烟",
@@ -6679,7 +6691,7 @@
       }
     },
     {
-      "id": "496",
+      "id": "497",
       "category": "烟",
       "english": "KT&G_전자담배",
       "chinese": "KT&G电子烟",
@@ -6692,7 +6704,7 @@
       }
     },
     {
-      "id": "497",
+      "id": "498",
       "category": "烟",
       "english": "KT&G(일반궐련)",
       "chinese": "KT&G(일반궐련)",
@@ -6705,7 +6717,7 @@
       }
     },
     {
-      "id": "498",
+      "id": "499",
       "category": "烟",
       "english": "KT&G(핏)",
       "chinese": "KT&G(핏)",
@@ -6718,7 +6730,7 @@
       }
     },
     {
-      "id": "499",
+      "id": "500",
       "category": "烟",
       "english": "KT&G 릴 핏",
       "chinese": "KT&G 릴 핏",
@@ -6729,7 +6741,7 @@
       }
     },
     {
-      "id": "500",
+      "id": "501",
       "category": "烟",
       "english": "所有电子烟机器",
       "chinese": "所有电子烟机器",
@@ -6746,7 +6758,7 @@
       }
     },
     {
-      "id": "501",
+      "id": "502",
       "category": "酒",
       "english": "MARTELL",
       "chinese": "马爹利",
@@ -6759,7 +6771,7 @@
       }
     },
     {
-      "id": "502",
+      "id": "503",
       "category": "酒",
       "english": "BALLANTINES",
       "chinese": "百龄坛",
@@ -6772,7 +6784,7 @@
       }
     },
     {
-      "id": "503",
+      "id": "504",
       "category": "酒",
       "english": "CHIVAS REGAL",
       "chinese": "芝华士",
@@ -6785,7 +6797,7 @@
       }
     },
     {
-      "id": "504",
+      "id": "505",
       "category": "酒",
       "english": "GLENFARCLAS",
       "chinese": "GLENFARCLAS",
@@ -6796,7 +6808,7 @@
       }
     },
     {
-      "id": "505",
+      "id": "506",
       "category": "酒",
       "english": "HENNESSY",
       "chinese": "轩尼诗",
@@ -6811,7 +6823,7 @@
       }
     },
     {
-      "id": "506",
+      "id": "507",
       "category": "酒",
       "english": "NIO COCKTAILS",
       "chinese": "NIO COCKTAILS",
@@ -6822,7 +6834,7 @@
       }
     },
     {
-      "id": "507",
+      "id": "508",
       "category": "酒",
       "english": "MOUTAI(DDM)",
       "chinese": "茅台(DDM)",
@@ -6836,7 +6848,7 @@
       }
     },
     {
-      "id": "508",
+      "id": "509",
       "category": "酒",
       "english": "MOUTAI (THQ)",
       "chinese": "MOUTAI (THQ)",
@@ -6848,7 +6860,7 @@
       }
     },
     {
-      "id": "509",
+      "id": "510",
       "category": "酒",
       "english": "ROYAL SALUTE",
       "chinese": "皇家礼炮",
@@ -6861,7 +6873,7 @@
       }
     },
     {
-      "id": "510",
+      "id": "511",
       "category": "酒",
       "english": "REMY MARTIN",
       "chinese": "人头马",
@@ -6874,7 +6886,7 @@
       }
     },
     {
-      "id": "511",
+      "id": "512",
       "category": "酒",
       "english": "SAZERAC",
       "chinese": "SAZERAC",
@@ -6885,7 +6897,7 @@
       }
     },
     {
-      "id": "512",
+      "id": "513",
       "category": "酒",
       "english": "VEUVE CLICQUOT",
       "chinese": "凯歌香槟",
@@ -6896,7 +6908,7 @@
       }
     },
     {
-      "id": "513",
+      "id": "514",
       "category": "酒",
       "english": "CAMUS MOUTAI",
       "chinese": "贵州茅台",
@@ -6907,7 +6919,7 @@
       }
     },
     {
-      "id": "514",
+      "id": "515",
       "category": "食品",
       "english": "CHEONG KWAN JANG",
       "chinese": "正官庄一般",
@@ -6926,7 +6938,7 @@
       }
     },
     {
-      "id": "515",
+      "id": "516",
       "category": "食品",
       "english": "CHEONG KWAN JANG (뿌리삼)",
       "chinese": "正官庄人参根",
@@ -6945,7 +6957,7 @@
       }
     },
     {
-      "id": "516",
+      "id": "517",
       "category": "食品",
       "english": "CENOVIS",
       "chinese": "CENOVIS",
@@ -6958,7 +6970,7 @@
       }
     },
     {
-      "id": "517",
+      "id": "518",
       "category": "食品",
       "english": "배러밀",
       "chinese": "BETTERMEAL",
@@ -6969,7 +6981,7 @@
       }
     },
     {
-      "id": "518",
+      "id": "519",
       "category": "食品",
       "english": "다나누리",
       "chinese": "DANANURI",
@@ -6983,7 +6995,7 @@
       }
     },
     {
-      "id": "519",
+      "id": "520",
       "category": "食品",
       "english": "대호물산식품",
       "chinese": "Daeho食品",
@@ -6994,7 +7006,7 @@
       }
     },
     {
-      "id": "520",
+      "id": "521",
       "category": "食品",
       "english": "그래인스쿠키",
       "chinese": "GRAINS COOKIE",
@@ -7005,7 +7017,7 @@
       }
     },
     {
-      "id": "521",
+      "id": "522",
       "category": "食品",
       "english": "에이티",
       "chinese": "AT",
@@ -7016,7 +7028,7 @@
       }
     },
     {
-      "id": "522",
+      "id": "523",
       "category": "食品",
       "english": "팔도카라멜",
       "chinese": "PALDO CARAMEL",
@@ -7027,7 +7039,7 @@
       }
     },
     {
-      "id": "523",
+      "id": "524",
       "category": "食品",
       "english": "파삭",
       "chinese": "PASAAC",
@@ -7038,7 +7050,7 @@
       }
     },
     {
-      "id": "524",
+      "id": "525",
       "category": "食品",
       "english": "태극당",
       "chinese": "TAEGEUKDANG",
@@ -7049,7 +7061,7 @@
       }
     },
     {
-      "id": "525",
+      "id": "526",
       "category": "食品",
       "english": "생과방",
       "chinese": "SAENGGWABANG",
@@ -7060,7 +7072,7 @@
       }
     },
     {
-      "id": "526",
+      "id": "527",
       "category": "食品",
       "english": "제이앤제이 식품",
       "chinese": "J&J FOOD",
@@ -7071,7 +7083,7 @@
       }
     },
     {
-      "id": "527",
+      "id": "528",
       "category": "食品",
       "english": "엘에이치앤디",
       "chinese": "LH&D",
@@ -7085,7 +7097,7 @@
       }
     },
     {
-      "id": "528",
+      "id": "529",
       "category": "食品",
       "english": "DELIGHT PROJECT",
       "chinese": "DELIGHT PROJECT",
@@ -7097,7 +7109,7 @@
       }
     },
     {
-      "id": "529",
+      "id": "530",
       "category": "食品",
       "english": "이삭토스트",
       "chinese": "ISAAC TOAST",
@@ -7108,7 +7120,7 @@
       }
     },
     {
-      "id": "530",
+      "id": "531",
       "category": "食品",
       "english": "원스인어문",
       "chinese": "원스인어문",
@@ -7119,7 +7131,7 @@
       }
     },
     {
-      "id": "531",
+      "id": "532",
       "category": "食品",
       "english": "금옥당",
       "chinese": "金玉堂",
@@ -7130,7 +7142,7 @@
       }
     },
     {
-      "id": "532",
+      "id": "533",
       "category": "食品",
       "english": "허니버터아몬드",
       "chinese": "蜂蜜黄油杏仁",
@@ -7141,7 +7153,7 @@
       }
     },
     {
-      "id": "533",
+      "id": "534",
       "category": "食品",
       "english": "일동후디스(분유)",
       "chinese": "ILDONG FOODIS（奶粉）",
@@ -7152,7 +7164,7 @@
       }
     },
     {
-      "id": "534",
+      "id": "535",
       "category": "食品",
       "english": "남양유업(분유)",
       "chinese": "南阳乳业",
@@ -7163,7 +7175,7 @@
       }
     },
     {
-      "id": "535",
+      "id": "536",
       "category": "食品",
       "english": "매일유업(분유)",
       "chinese": "매일유업(분유)",
@@ -7174,7 +7186,7 @@
       }
     },
     {
-      "id": "536",
+      "id": "537",
       "category": "食品",
       "english": "만나당",
       "chinese": "MANNADANG",
@@ -7185,7 +7197,7 @@
       }
     },
     {
-      "id": "537",
+      "id": "538",
       "category": "食品",
       "english": "피닉스진생",
       "chinese": "凤凰人参",
@@ -7196,7 +7208,7 @@
       }
     },
     {
-      "id": "538",
+      "id": "539",
       "category": "食品",
       "english": "동원F&B",
       "chinese": "동원F&B",
@@ -7207,7 +7219,7 @@
       }
     },
     {
-      "id": "539",
+      "id": "540",
       "category": "食品",
       "english": "RAYDEL",
       "chinese": "RAYDEL",
@@ -7219,7 +7231,7 @@
       }
     },
     {
-      "id": "540",
+      "id": "541",
       "category": "食品",
       "english": "타이거모닝",
       "chinese": "TIGER MORNING",
@@ -7230,7 +7242,7 @@
       }
     },
     {
-      "id": "541",
+      "id": "542",
       "category": "食品",
       "english": "한국식품",
       "chinese": "韩国食品",
@@ -7241,7 +7253,7 @@
       }
     },
     {
-      "id": "542",
+      "id": "543",
       "category": "食品",
       "english": "CENTRUM",
       "chinese": "善存",
@@ -7252,7 +7264,7 @@
       }
     },
     {
-      "id": "543",
+      "id": "544",
       "category": "纪念品",
       "english": "HAESOO.L",
       "chinese": "海秀儿(14K除外)",
@@ -7266,7 +7278,7 @@
       }
     },
     {
-      "id": "544",
+      "id": "545",
       "category": "纪念品",
       "english": "HAESOO.L JEW (14K)",
       "chinese": "海秀儿(14K足金)",
@@ -7280,7 +7292,7 @@
       }
     },
     {
-      "id": "545",
+      "id": "546",
       "category": "纪念品",
       "english": "KAKAO FRIENDS",
       "chinese": "可可朋友",
@@ -7293,7 +7305,7 @@
       }
     },
     {
-      "id": "546",
+      "id": "547",
       "category": "纪念品",
       "english": "PORORO",
       "chinese": "宝露露",
@@ -7306,7 +7318,7 @@
       }
     },
     {
-      "id": "547",
+      "id": "548",
       "category": "纪念品",
       "english": "에이치에스에프",
       "chinese": "HSF",
@@ -7317,7 +7329,7 @@
       }
     },
     {
-      "id": "548",
+      "id": "549",
       "category": "纪念品",
       "english": "주영엔에스",
       "chinese": "JUYEONG NS",
@@ -7328,7 +7340,7 @@
       }
     },
     {
-      "id": "549",
+      "id": "550",
       "category": "纪念品",
       "english": "오설록",
       "chinese": "OSULLOC",
@@ -7340,7 +7352,7 @@
       }
     },
     {
-      "id": "550",
+      "id": "551",
       "category": "纪念品",
       "english": "쎄콩데",
       "chinese": "SECONDAIRE",
@@ -7351,7 +7363,7 @@
       }
     },
     {
-      "id": "551",
+      "id": "552",
       "category": "纪念品",
       "english": "슈퍼말차",
       "chinese": "SUPER MATCHA",
@@ -7362,7 +7374,7 @@
       }
     },
     {
-      "id": "552",
+      "id": "553",
       "category": "纪念品",
       "english": "MONDAY EDITION",
       "chinese": "MONDAY EDITION",
@@ -7374,7 +7386,7 @@
       }
     },
     {
-      "id": "553",
+      "id": "554",
       "category": "纪念品",
       "english": "TANI BY MINETANI",
       "chinese": "TANI BY MINETANI",
@@ -7386,7 +7398,7 @@
       }
     },
     {
-      "id": "554",
+      "id": "555",
       "category": "纪念品",
       "english": "THE PARKJI",
       "chinese": "THE PARKJI",
@@ -7398,7 +7410,7 @@
       }
     },
     {
-      "id": "555",
+      "id": "556",
       "category": "纪念品",
       "english": "누리에",
       "chinese": "NURIE",
@@ -7411,7 +7423,7 @@
       }
     },
     {
-      "id": "556",
+      "id": "557",
       "category": "纪念品",
       "english": "유엠(코스메틱)",
       "chinese": "UM(化妆品)",
@@ -7422,7 +7434,7 @@
       }
     },
     {
-      "id": "557",
+      "id": "558",
       "category": "纪念品",
       "english": "유엠(유아)",
       "chinese": "UM(幼儿用品)",
@@ -7433,7 +7445,7 @@
       }
     },
     {
-      "id": "558",
+      "id": "559",
       "category": "纪念品",
       "english": "유엠(캐릭터)",
       "chinese": "UM(玩具)",
@@ -7445,7 +7457,7 @@
       }
     },
     {
-      "id": "559",
+      "id": "560",
       "category": "电子",
       "english": "DYSON KOREA",
       "chinese": "戴森",
@@ -7461,7 +7473,7 @@
       }
     },
     {
-      "id": "560",
+      "id": "561",
       "category": "电子",
       "english": "AFTER SHOKZ",
       "chinese": "AFTER SHOKZ",
@@ -7472,7 +7484,7 @@
       }
     },
     {
-      "id": "561",
+      "id": "562",
       "category": "电子",
       "english": "BANG&OLUFSEN",
       "chinese": "B&O",
@@ -7485,7 +7497,7 @@
       }
     },
     {
-      "id": "562",
+      "id": "563",
       "category": "电子",
       "english": "BOWERS&WILKINS",
       "chinese": "BOWERS&WILKINS",
@@ -7496,7 +7508,7 @@
       }
     },
     {
-      "id": "563",
+      "id": "564",
       "category": "电子",
       "english": "GOPRO",
       "chinese": "GOPRO",
@@ -7509,7 +7521,7 @@
       }
     },
     {
-      "id": "564",
+      "id": "565",
       "category": "电子",
       "english": "PHILIPS",
       "chinese": "飞利浦",
@@ -7523,7 +7535,7 @@
       }
     },
     {
-      "id": "565",
+      "id": "566",
       "category": "电子",
       "english": "EVEN REALITIES",
       "chinese": "EVEN REALITIES",
@@ -7534,7 +7546,7 @@
       }
     },
     {
-      "id": "566",
+      "id": "567",
       "category": "电子",
       "english": "PLAUD",
       "chinese": "PLAUD",
@@ -7545,7 +7557,7 @@
       }
     },
     {
-      "id": "567",
+      "id": "568",
       "category": "电子",
       "english": "쿠쿠",
       "chinese": "福库",
@@ -7558,7 +7570,7 @@
       }
     },
     {
-      "id": "568",
+      "id": "569",
       "category": "电子",
       "english": "삼성",
       "chinese": "三星",
@@ -7577,7 +7589,7 @@
       }
     },
     {
-      "id": "569",
+      "id": "570",
       "category": "电子",
       "english": "SONY",
       "chinese": "索尼",
@@ -7588,7 +7600,7 @@
       }
     },
     {
-      "id": "570",
+      "id": "571",
       "category": "电子",
       "english": "LG",
       "chinese": "LG",
@@ -7599,7 +7611,7 @@
       }
     },
     {
-      "id": "571",
+      "id": "572",
       "category": "电子",
       "english": "INSTA360",
       "chinese": "INSTA360",
@@ -7610,7 +7622,7 @@
       }
     },
     {
-      "id": "572",
+      "id": "573",
       "category": "电子",
       "english": "골프버디",
       "chinese": "GOLFBUDDY",
@@ -7621,7 +7633,7 @@
       }
     },
     {
-      "id": "573",
+      "id": "574",
       "category": "电子",
       "english": "AFTERSHOKZ",
       "chinese": "AFTERSHOKZ",
@@ -7635,7 +7647,7 @@
       }
     },
     {
-      "id": "574",
+      "id": "575",
       "category": "电子",
       "english": "BOSE",
       "chinese": "BOSE",
@@ -7654,7 +7666,7 @@
       }
     },
     {
-      "id": "575",
+      "id": "576",
       "category": "电子",
       "english": "AUDIO-TECHNICA",
       "chinese": "AUDIO-TECHNICA",
@@ -7666,7 +7678,7 @@
       }
     },
     {
-      "id": "576",
+      "id": "577",
       "category": "电子",
       "english": "FUJI",
       "chinese": "富士",
@@ -7679,7 +7691,7 @@
       }
     },
     {
-      "id": "577",
+      "id": "578",
       "category": "电子",
       "english": "니블스",
       "chinese": "NIBBLES",
@@ -7690,7 +7702,7 @@
       }
     },
     {
-      "id": "578",
+      "id": "579",
       "category": "电子",
       "english": "PANASONIC",
       "chinese": "松下",
@@ -7703,7 +7715,7 @@
       }
     },
     {
-      "id": "579",
+      "id": "580",
       "category": "电子",
       "english": "선경DFS ACC(국산)",
       "chinese": "선경DFS ACC(本土)",
@@ -7714,7 +7726,7 @@
       }
     },
     {
-      "id": "580",
+      "id": "581",
       "category": "电子",
       "english": "풀리오",
       "chinese": "PULIO",
