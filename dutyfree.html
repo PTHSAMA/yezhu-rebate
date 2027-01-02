@@ -168,6 +168,7 @@ button{
 .result-head{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .result-store{font-size:18px;font-weight:700}
 .result-rebate{font-family:"Microsoft YaHei",sans-serif;font-size:13px;color:#675d63}
+.result-original-price{margin-top:9px;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:14px;color:#776774;font-weight:600}
 .result-price{margin-top:8px;font-family:Georgia,"Times New Roman","Microsoft YaHei",sans-serif;font-size:27px;font-weight:600}
 .formula{margin-top:6px;font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#796d72;font-size:12px;line-height:1.5}
 .copy{
@@ -409,7 +410,23 @@ async function fetchJson(url){const r=await fetch(noCache(url),{cache:"no-store"
 function formatPercent(v){const n=Number(v)*100;return (Math.abs(n-Math.round(n))<1e-6?Math.round(n):n.toFixed(2).replace(/0+$/,"").replace(/\.$/,""))+"%"}
 function formatDiscount(v){const n=Number(v)*10;return n.toFixed(2).replace(/0+$/,"").replace(/\.$/,"")+"折"}
 function formatMoney(v){return Math.round(Number(v)).toLocaleString("zh-CN")}
-function displayStoreName(s){return {"乐天明洞":"明洞乐天免税","明洞乐天":"明洞乐天免税"}[s]||s}
+// 页面展示名称统一明确为免税店，不改变底层返点数据的店铺键名。
+function displayStoreName(s){
+ const names={
+  "乐天明洞":"明洞乐天免税店", "明洞乐天":"明洞乐天免税店",
+  "乐天蚕室":"蚕室乐天免税店", "蚕室乐天":"蚕室乐天免税店",
+  "新世界":"新世界免税店", "新罗":"新罗免税店",
+  "现代":"现代免税店", "爱宝客":"爱宝客免税店",
+  "釜山乐天":"釜山乐天免税店", "乐天釜山":"釜山乐天免税店",
+  "济州乐天":"济州乐天免税店", "乐天济州":"济州乐天免税店",
+  "济州新罗":"济州新罗免税店", "新罗济州":"济州新罗免税店",
+  "釜山":"釜山免税店", "济州":"济州免税店"
+ };
+ const name=names[String(s??"").trim()]||String(s??"").trim();
+ if(!name)return "免税店";
+ return name.includes("免税") ? name : name+"免税店";
+}
+function formatUsd(v){return Number(v).toLocaleString("en-US",{maximumFractionDigits:8})}
 function cleanRemark(v){return String(v||"").trim()}
 function parseDiscount(v){let t=String(v??"").trim().replace(/折/g,"");if(!t)return null;let n=parseFloat(t);if(Number.isNaN(n))return null;if(n>1)return n/10;return n}
 function showToast(m){toast.textContent=m;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),1500)}
@@ -462,12 +479,12 @@ function calculateAll(scroll=true){
 function renderResults(scroll=true){
  resultList.innerHTML="";
  currentResults.forEach(r=>{const formula=r.price+" × (1 - "+formatPercent(r.rebate)+") × "+formatDiscount(r.discount)+" × "+r.exchange;
- const d=document.createElement("div");d.className="result";d.innerHTML='<div class="result-head"><div class="result-store">'+esc(displayStoreName(r.store))+'</div><div class="result-rebate">返点 '+formatPercent(r.rebate)+'</div></div><div class="result-price">'+formatMoney(r.amount)+' 元</div><div class="formula">'+esc(formula)+'</div>';
+ const d=document.createElement("div");d.className="result";d.innerHTML='<div class="result-head"><div class="result-store">'+esc(displayStoreName(r.store))+'</div><div class="result-rebate">返点 '+formatPercent(r.rebate)+'</div></div><div class="result-original-price">商品原价：'+formatUsd(r.price)+' USD</div><div class="result-price">'+formatMoney(r.amount)+' 元</div><div class="formula">'+esc(formula)+'</div>';
  const b=document.createElement("button");b.className="copy";b.textContent="复制此店结果";b.onclick=()=>copyText(singleText(r));d.appendChild(b);resultList.appendChild(d)});
  resultSection.style.display="block";if(scroll)setTimeout(()=>resultSection.scrollIntoView({behavior:"smooth",block:"start"}),80)
 }
-function singleText(r){return displayStoreName(r.store)+"\n返点："+formatPercent(r.rebate)+(r.discount!==1?"\n折扣："+formatDiscount(r.discount):"")+"\n汇率："+r.exchange+"\n到手价格："+formatMoney(r.amount)+" 元"}
-function allText(){if(!currentBrand||!currentResults.length)return"";const a=[currentBrand.english||currentBrand.chinese||""];if(currentBrand.chinese&&currentBrand.chinese!==a[0])a.push(currentBrand.chinese);a.push("汇率："+currentResults[0].exchange,"");currentResults.forEach((r,i)=>{a.push(displayStoreName(r.store)+"  "+formatPercent(r.rebate),"到手价格 "+formatMoney(r.amount)+" 元");if(i<currentResults.length-1)a.push("")});return a.join("\n")}
+function singleText(r){return displayStoreName(r.store)+"\n原价："+formatUsd(r.price)+" USD\n返点："+formatPercent(r.rebate)+(r.discount!==1?"\n折扣："+formatDiscount(r.discount):"")+"\n汇率："+r.exchange+"\n到手价格："+formatMoney(r.amount)+" 元"}
+function allText(){if(!currentBrand||!currentResults.length)return"";const a=[currentBrand.english||currentBrand.chinese||""];if(currentBrand.chinese&&currentBrand.chinese!==a[0])a.push(currentBrand.chinese);a.push("原价："+formatUsd(currentResults[0].price)+" USD","汇率："+currentResults[0].exchange,"");currentResults.forEach((r,i)=>{a.push(displayStoreName(r.store),"返点："+formatPercent(r.rebate),...(r.discount!==1?["折扣："+formatDiscount(r.discount)]:[]),"到手价格："+formatMoney(r.amount)+" 元");if(i<currentResults.length-1)a.push("")});return a.join("\n")}
 async function copyText(t){if(!t)return;try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement("textarea");x.value=t;x.style.position="fixed";x.style.opacity="0";document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}showToast("已复制")}
 async function initialLoad(){searchInput.disabled=searchButton.disabled=true;try{await Promise.all([loadSettings(),loadDatabase()]);searchInput.disabled=searchButton.disabled=false;searchInput.focus()}catch(e){console.error(e);dataStatus.textContent="数据加载失败";alert("最新返点或汇率加载失败，请稍后刷新网页。")}}
 searchButton.onclick=searchBrands;
